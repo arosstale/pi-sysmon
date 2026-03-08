@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-sysmon",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "System monitor & resource manager. RAM/disk dashboard, process audit, memory hog detection, one-click cleanup. Carmack-style: measure everything, cut the waste.",
   "keywords": ["pi-package", "pi-extension", "system-monitor", "sysmon", "processes", "memory", "disk", "cleanup"],
   "license": "MIT",
