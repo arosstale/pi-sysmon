@@ -5,7 +5,7 @@
   "keywords": ["pi-package", "pi-extension", "system-monitor", "sysmon", "processes", "memory", "disk", "cleanup"],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-sysmon.git" },
+  "repository": { "type": "git", "url": "https://github.com/artale93/pi-sysmon.git" },
   "extensions": ["extensions/pi-sysmon.ts"],
   "pi": {
     "commands": ["sysmon"],
