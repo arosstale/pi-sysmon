@@ -2,13 +2,52 @@
   "name": "@artale/pi-sysmon",
   "version": "2.0.0",
   "description": "System monitor & resource manager. RAM/disk dashboard, process audit, memory hog detection, one-click cleanup. Carmack-style: measure everything, cut the waste.",
-  "keywords": ["pi-package", "pi-extension", "system-monitor", "sysmon", "processes", "memory", "disk", "cleanup"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "system-monitor",
+    "sysmon",
+    "processes",
+    "memory",
+    "disk",
+    "cleanup"
+  ],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/artale93/pi-sysmon.git" },
-  "extensions": ["extensions/pi-sysmon.ts"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-sysmon"
+  },
+  "extensions": [
+    "extensions/pi-sysmon.ts"
+  ],
+  "scripts": {
+    "test": "pi -ne --no-tools -e \"extensions/pi-sysmon.ts\" -p \"reply with one word: loaded\"",
+    "build": "echo \"build ok\""
+  },
   "pi": {
-    "commands": ["sysmon"],
-    "tools": ["sysmon_status", "sysmon_top", "sysmon_kill", "sysmon_clean"]
+    "extensions": [
+      "./extensions/pi-sysmon.ts"
+    ]
+  },
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-sysmon",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0"
+  },
+  "files": [
+    "README.md",
+    "extensions/**/*",
+    "src/**/*",
+    "policy/**/*"
+  ],
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
   }
 }

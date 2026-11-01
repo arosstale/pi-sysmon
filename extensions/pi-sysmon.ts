@@ -17,7 +17,7 @@
  *
  * Tools: sysmon_status, sysmon_top, sysmon_kill, sysmon_clean
  */
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { Type } from "@sinclair/typebox";
 import { existsSync, readFileSync, writeFileSync, appendFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
@@ -539,7 +539,7 @@ export default function (pi: ExtensionAPI) {
     parameters: Type.Object({
       limit: Type.Optional(Type.Number({ description: "Number of top processes (default: 10)" })),
     }),
-    execute: async (params) => {
+    execute: async (_toolCallId, params) => {
       const s = getStatus();
       return JSON.stringify(s.topApps.slice(0, params.limit || 10), null, 2);
     }
@@ -551,7 +551,7 @@ export default function (pi: ExtensionAPI) {
     parameters: Type.Object({
       name: Type.String({ description: "Process name (e.g., Discord, Zoom, chrome)" }),
     }),
-    execute: async (params) => killByName(params.name),
+    execute: async (_toolCallId, params) => killByName(params.name),
   });
 
   pi.registerTool({
