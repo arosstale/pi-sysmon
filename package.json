@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-sysmon",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "System monitor & resource manager. RAM/disk dashboard, process audit, memory hog detection, one-click cleanup. Carmack-style: measure everything, cut the waste.",
   "keywords": [
     "pi-package",
@@ -16,8 +16,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-sysmon"
+    "url": "git+https://github.com/arosstale/pi-sysmon.git"
   },
   "extensions": [
     "extensions/pi-sysmon.ts"
@@ -31,9 +30,9 @@
       "./extensions/pi-sysmon.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-sysmon",
+  "homepage": "https://github.com/arosstale/pi-sysmon#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-sysmon/issues"
   },
   "publishConfig": {
     "access": "public"
